@@ -141,6 +141,8 @@ LOGOS: dict[str, str] = {
     "SaudiStockDigest":   "saudistockdigest",
     "Sunshine Boulevard": "sunshine",
     "Flavour Trove":      "flavourtrove",
+    "NASA":               "nasa",
+    "RTX":                "rtx",
 }
 
 

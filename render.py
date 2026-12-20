@@ -89,7 +89,7 @@ PROJECTS: list[dict[str, str]] = [
         "title": "LEETION",
         "desc": "save LeetCode problems and solutions directly to your Notion database.",
         "body": r"""
-    - 150k+ impressions & 1.4k+ installs
+    - 310k+ impressions & 2.1k+ active users (GA4)
     - Auto-extracts problem details and code from LeetCode.
     - Built-in spaced repetition to schedule reviews and notification system to remind you.
     - Save multiple languages to the same problem entry.

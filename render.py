@@ -61,7 +61,6 @@ CONTACT: list[tuple[str, str]] = [
 ]
 
 NOW: list[str] = [
-    "building the future of notetaking @ kov",
     "reclaiming people's peace from phone calls @ osmo",
     "writing two books, ranging from mathematics to an introductory piece on Python",
 ]
@@ -111,9 +110,11 @@ PROJECTS: list[dict[str, str]] = [
 
 # (company, role, dates) — most recent first. A company may appear twice.
 WORK: list[tuple[str, str, str]] = [
-    ("Northeastern", "Teaching Assistant", "Sep 2026 - Present"),
-    ("Flavour Trove", "Forward Deployed Software Engineer", "Aug 2026 - Present"),
-    ("kov", "Co-Founder", "Jan 2026 - Present"),
+    ("NASA", "Software Engineering Intern", "Spring 2027"),
+    ("RTX", "Systems Engineering Intern", "Summer 2027"),
+    ("Northeastern", "Teaching Assistant", "Sep - Dec 2026"),
+    ("Flavour Trove", "Forward Deployed Software Engineer", "Aug - Sep 2026"),
+    ("kov", "Co-Founder", "Jan - Dec 2026"),
     ("OsmO", "Full-Stack SWE Intern", "May - Jul 2026"),
     ("AWS", "AI & ML Scholar (Phase 1)", "Feb - June 2026"),
     ("Leetion", "Creator", "Dec 2025 - Feb 2026"),
